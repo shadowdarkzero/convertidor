@@ -1,0 +1,5 @@
+{
+  "name": "Conversor de Excel a CSV",
+  "description": "Una herramienta sencilla y rápida para convertir tus archivos de Microsoft Excel (.xlsx, .xls) al formato CSV.",
+  "requestFramePermissions": []
+}
